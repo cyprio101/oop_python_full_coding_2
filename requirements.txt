@@ -1,0 +1,2 @@
+# This project is a static browser app. Python is executed client-side by Pyodide.
+# No Python package installation is required to run the app locally.
